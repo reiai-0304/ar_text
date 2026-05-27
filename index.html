@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+  <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+</head>
+
+<body style="margin:0; overflow:hidden;">
+  <a-scene embedded arjs>
+
+    <a-assets>
+      <img id="art" src="illust.jpg">
+    </a-assets>
+
+    <a-marker preset="hiro">
+
+      <a-image
+        src="#art"
+        position="0 0.5 0"
+        rotation="-90 0 0"
+        width="1"
+        height="1">
+      </a-image>
+
+    </a-marker>
+
+    <a-entity camera></a-entity>
+
+  </a-scene>
+</body>
+</html>
